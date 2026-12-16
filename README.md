@@ -1,14 +1,21 @@
 # Torob for Tours
 
-📧 **tools@formaloo.com** · 🌐 **Live demo: [torob-for-tours.vercel.app](https://torob-for-tours.vercel.app)**
+📧 **alisina.fakhraei@gmail.com** · 🌐 **Live demo: [torob-for-tours.vercel.app](https://torob-for-tours.vercel.app)**
 
 A Torob-style comparison marketplace for weekend tours in Iran. Instead of scrolling dozens of agency posts with misleading "from" prices, you pick a tour (summit, hike, desert, chill, forest), compare every agency that runs it side by side with the real price for your party, trust KPIs and verified-trip reviews, and see which one is the best pick and why.
 Built for Torob's AI Product Engineer challenge. All tours, agencies, prices and reviews are sample data.
 
 ## About me
 
-I'm **Sina**, a Senior Product Manager based in Tehran.
-[LinkedIn](https://www.linkedin.com/in/alisina-fakhraei/)
+**Sina Fakhraei**, Product Builder | B2B SaaS & Fintech | Growth, Activation & Retention | AI-powered Products
+
+- Product Manager at **Formaloo**, a no-code platform used by 25,000+ businesses
+- Product Marketing Manager at **blu Pay**
+- Product Management Bootcamp Teaching Assistant at **Diginext Academy**
+- Partnerships Manager at **TEDxTehran**
+- Sharif University of Technology
+
+🔗 [LinkedIn](https://www.linkedin.com/in/alisina-fakhraei/) · [Personal website](https://alisinafakhraei.site/)
 
 ---
 
